@@ -3,7 +3,7 @@ import { useEffect, useMemo, useState } from 'react';
 const EXPENSE_CATS = ['Food', 'Rent', 'Transport', 'Shopping', 'Bills', 'Health', 'Education', 'Entertainment', 'Other'];
 const INCOME_CATS = ['Salary', 'Freelance', 'Business', 'Gift', 'Other'];
 const METHODS = ['Cash', 'bKash', 'Nagad', 'Card'];
-const DONUT_COLORS = ['#9db4a8', '#8a94a6', '#b0a58a', '#a68a94', '#7d8c84', '#94a3b8', '#b08a8a', '#6b7c74', '#5c665f'];
+const DONUT_COLORS = ['#d4b978', '#8a94a6', '#b0a58a', '#a68a94', '#7d8c84', '#94a3b8', '#b08a8a', '#6b7c74', '#5c665f'];
 
 const taka = (n) => `৳${Math.round(n).toLocaleString('en-IN')}`;
 const monthKey = (date) => date.slice(0, 7);
