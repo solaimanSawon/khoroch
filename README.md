@@ -1,5 +1,7 @@
 # Khoroch — Personal Expense Tracker
 
+**▶ Live Demo: [https://khoroch-sooty.vercel.app](https://khoroch-sooty.vercel.app)**
+
 A calm, deep finance dashboard for Bangladeshi users. Track income and
 expenses in taka (৳), set monthly budgets, and see where your money goes.
 
